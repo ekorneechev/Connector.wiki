@@ -15,6 +15,7 @@ Connector является программой, реализующей инте
 * добавятся новые программы для запуска. 
 
 **_Содержание wiki:_**
+* [Главная](https://github.com/ekorneechev/Connector/wiki)
 * [Установка](https://github.com/ekorneechev/Connector/wiki/install)
 * [Первый запуск](https://github.com/ekorneechev/Connector/wiki/first_start)
 * [Настройка программы](https://github.com/ekorneechev/Connector/wiki/configure)
