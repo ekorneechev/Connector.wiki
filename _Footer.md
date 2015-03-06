@@ -1,2 +1,2 @@
 * [Connector - GitHub](https://github.com/ekorneechev/Connector) 
-* [Отправить письмо разработчику](mailto:ekorneechev@gmail.com)
+* [Связь с разработчиком](mailto:ekorneechev@gmail.com)
