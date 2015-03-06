@@ -1,3 +1,5 @@
-[Установка](https://github.com/ekorneechev/Connector/wiki/install)
-
-[Установка](https://github.com/ekorneechev/Connector/wiki/install)
+* [Установка](https://github.com/ekorneechev/Connector/wiki/install)
+* Первый запуск
+* Настройка программы
+* Дополнительные параметры подключений
+* Работа со списком подключений
