@@ -5,4 +5,4 @@
 
 ![Дополнительные параметры RDP-подключения](http://www.hostimage.tk/upload_image/863d5733a84eac6c3eb3b4bf16caf51b.png)
 
-Как видно из изображения, Вы также можете сохранить введенные значения в [список подключений](https://github.com/ekorneechev/Connector/wiki/list_connect)
+Как видно из изображения, Вы также можете сохранить введенные значения в [список подключений](https://github.com/ekorneechev/Connector/wiki/list_connect). Для этого Вам необходимо ввести имя подключения и нажать кнопку сохранить.
