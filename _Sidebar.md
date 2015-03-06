@@ -3,4 +3,4 @@
 * [Первый запуск](https://github.com/ekorneechev/Connector/wiki/first_start)
 * [Настройка программы](https://github.com/ekorneechev/Connector/wiki/configure)
 * [Дополнительные параметры подключений](https://github.com/ekorneechev/Connector/wiki/other_parameters)
-* [Работа со списком подключений](https://github.com/ekorneechev/Connector/wiki/list_connect)
+* [Список сохраненных подключений](https://github.com/ekorneechev/Connector/wiki/list_connect)
