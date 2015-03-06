@@ -17,4 +17,6 @@
 `sudo apt-get install libgtk-3-0 python3 python3-gi remmina icaclient vmware-view-client vncviewer`
 
 После этого можно устанавливать Connector. 
-Пакет для установки можно скачать [ЗДЕСЬ](https://github.com/ekorneechev/Connector/tree/master/deb_package).
+Пакет для установки можно скачать [ЗДЕСЬ](https://github.com/ekorneechev/Connector/tree/master/deb_package). Либо выполните следующую команду, находясь в любом каталоге:
+
+`git clone https://github.com/ekorneechev/Connector.git && cd Connector/deb_package && sudo dpkg -i *.deb`
