@@ -3,6 +3,6 @@
 
 Ниже продемонстрированы дополнительные параметры подключения к удаленному рабочему столу Windows (RDP) с использованием программы Remmina:
 
-![Дополнительные параметры RDP-подключения](http://www.hostimage.tk/upload_image/863d5733a84eac6c3eb3b4bf16caf51b.png)
+![Дополнительные параметры RDP-подключения](https://raw.githubusercontent.com/ekorneechev/Connector/gh-pages/images/pref_rdp.png)
 
 Как видно из изображения, Вы также можете сохранить введенные значения в [список подключений](https://github.com/ekorneechev/Connector/wiki/list_connect). Для этого Вам необходимо ввести имя подключения и нажать кнопку "Сохранить".
