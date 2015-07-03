@@ -5,7 +5,7 @@
 Connector разработан в качестве дипломного проекта для Московского Государственного Машиностроительного Университета ([МАМИ](http://www.mami.ru/)) по заказу [ООО "Удаленные системы"](http://www.remotesystems.ru/about/), сотрудником которой на данный момент автор и является.
 
 Программа написана на Python с использованием GTK+. 
-Разрабатывалась и отлаживалась на Linux Mint 17. При наличии необходимых программ может работать и на Ubuntu 14.04 и выше, однако могут наблюдаться баги в графическом интерфейсе.
+Разрабатывалась и отлаживалась на Linux Mint 17. При наличии необходимых программ может работать и на Ubuntu 14.04, также в последнее время все чаще внедряется в платформу ALT Linux.
 
 Connector является программой, реализующей интерфейс для пользователя к предустановленным программам для запуска их с введенными параметрами. Такими программами на данный момент являются: [Remmina](http://remmina.sourceforge.net/), [Citrix Receiver (ICA)](http://www.citrix.com/downloads/citrix-receiver/linux.html), [VMware Horizon Client](https://my.vmware.com/web/vmware/info/slug/desktop_end_user_computing/vmware_horizon_clients/3_0). Опционально могут использоваться [RealVNC (vncviewer)](http://www.realvnc.com/) и [FreeRDP](http://www.freerdp.com/). 
 
