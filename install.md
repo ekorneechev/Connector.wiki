@@ -22,4 +22,4 @@
 После этого можно устанавливать Connector. 
 Пакет для установки можно скачать [ЗДЕСЬ](https://github.com/ekorneechev/Connector/tree/master/deb_package). Либо выполните следующую команду, находясь в любом каталоге:
 
-`git clone https://github.com/ekorneechev/Connector.git && cd Connector/deb_package && sudo dpkg -i *.deb`
+`git clone https://github.com/ekorneechev/connector.git && cd connector/deb_package && sudo dpkg -i connector.deb`
