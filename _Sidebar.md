@@ -5,3 +5,4 @@
 * [Дополнительные параметры подключений](https://github.com/ekorneechev/Connector/wiki/other_parameters)
 * [Список сохраненных подключений](https://github.com/ekorneechev/Connector/wiki/list_connect)
 * [Другие возможности](https://github.com/ekorneechev/Connector/wiki/other)
+* [Сайт проекта Connector](http://www.myconnector.ru)
