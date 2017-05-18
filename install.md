@@ -5,9 +5,7 @@
 
 `$ su -`
 
-`# apt-get update`
-
-`# apt-get install connector`
+`# apt-get update; apt-get install connector`
 
 ### ОС Linux Mint
 Для оптимальной работы приложения необходимо установить следующие пакеты:
