@@ -23,4 +23,5 @@ Connector является программой, реализующей инте
 * [Настройка программы](https://github.com/ekorneechev/Connector/wiki/configure)
 * [Дополнительные параметры подключений](https://github.com/ekorneechev/Connector/wiki/other_parameters)
 * [Список сохраненных подключений](https://github.com/ekorneechev/Connector/wiki/list_connect)
+* [Режим КИОСК](https://github.com/ekorneechev/Connector/wiki/kiosk)
 * [Другие возможности](https://github.com/ekorneechev/Connector/wiki/other)
