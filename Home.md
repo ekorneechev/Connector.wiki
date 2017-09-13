@@ -17,11 +17,11 @@ Connector является программой, реализующей инте
 Разработка и тестирование программы на данный момент идет для ОС AltLinux - Alt StarterKit Mate и Alt WorkStation 8.x (пакет присутствует в последней стабильной ветке обновлений p8). Основное направление разработки - раcширение поддерживаемых возможностей FreeRDP. Также периодически выпускаются релизы для ОС Linux Mint (тестирование проводится на 17-ой версии).
 
 **_Содержание wiki:_**
-* [Главная](https://github.com/ekorneechev/Connector/wiki)
-* [Установка](https://github.com/ekorneechev/Connector/wiki/install)
-* [Первый запуск](https://github.com/ekorneechev/Connector/wiki/first_start)
-* [Настройка программы](https://github.com/ekorneechev/Connector/wiki/configure)
-* [Дополнительные параметры подключений](https://github.com/ekorneechev/Connector/wiki/other_parameters)
-* [Список сохраненных подключений](https://github.com/ekorneechev/Connector/wiki/list_connect)
-* [Режим КИОСК](https://github.com/ekorneechev/Connector/wiki/kiosk)
-* [Другие возможности](https://github.com/ekorneechev/Connector/wiki/other)
+* [Главная](http://wiki.myconnector.ru)
+* [Установка](http://wiki.myconnector.ru/install)
+* [Первый запуск](http://wiki.myconnector.ru/first_start)
+* [Настройка программы](http://wiki.myconnector.ru/configure)
+* [Дополнительные параметры подключений](http://wiki.myconnector.ru/other_parameters)
+* [Список сохраненных подключений](http://wiki.myconnector.ru/list_connect)
+* [Режим КИОСК](http://wiki.myconnector.ru/kiosk)
+* [Другие возможности](http://wiki.myconnector.ru/other)
