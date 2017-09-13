@@ -22,6 +22,7 @@
 
 `sudo apt-get install libgtk-3-0 python3 python3-gi remmina vncviewer`
 
+#### FreeRDP 
 Установка последней версии freerdp-x11 [здесь](https://github.com/FreeRDP/FreeRDP/wiki/Compilation). Или можете установить уже собранный пакет (версия 1.2.4), который можно скачать [здесь](https://github.com/ekorneechev/Connector/raw/master/deb/freerdp-x11_1.2.4-1_i386.deb).
 
 Не обязательными, но необходимыми для полного функционала программы являются:
