@@ -14,7 +14,7 @@ Connector - инструмент системного администратор
 Программа написана на Python с использованием GTK+. 
 Connector является программой, реализующей интерфейс для пользователя к предустановленным программам для запуска их с введенными параметрами. Такими программами на данный момент являются: [Remmina](http://remmina.sourceforge.net/), [Citrix Receiver (ICA)](http://www.citrix.com/downloads/citrix-receiver/linux.html), [VMware Horizon Client](https://my.vmware.com/web/vmware/info/slug/desktop_end_user_computing/vmware_horizon_clients/3_0). Дополнительно для протоколов VNC и RDP могут использоваться [RealVNC](http://www.realvnc.com/) ([TigerVNC](http://tigervnc.org/) в AltLinux) и [FreeRDP](http://www.freerdp.com/), соответственно. 
 
-Разработка и тестирование программы на данный момент идет для ОС AltLinux - Alt StarterKit Mate и Alt WorkStation 8.x (пакет присутствует в последней стабильной ветке обновлений p8). Основное направление разработки - раcширение поддерживаемых возможностей FreeRDP. Также периодически выпускаются релизы для ОС Linux Mint (тестирование проводится на 17-ой версии).
+Разработка и тестирование программы на данный момент идет для ОС AltLinux (пакет присутствует в последней стабильной ветке обновлений p8). Основное направление разработки - раcширение поддерживаемых возможностей FreeRDP. Также выпускаются релизы для ОС Linux Mint и Ubuntu.
 
 **_Содержание wiki:_**
 * [Главная](http://wiki.myconnector.ru)
