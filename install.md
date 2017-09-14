@@ -1,13 +1,13 @@
 ## Установка программы Connector
 
-### ALT (АльтЛинукс)
+### 1. ALT (АльтЛинукс)
 Актуальная версия пакета всегда доступна в официальном стабильном репозитории p8:
 
 `$ su -`
 
 `# apt-get update; apt-get install connector`
 
-### Linux Mint & Ubuntu
+### 2. Linux Mint & Ubuntu
 Для оптимальной работы приложения необходимо установить следующие пакеты:
 * libgtk-3-0 (версия 3.10 и выше)
 * python3 (>=3.2)
@@ -32,4 +32,13 @@
 * VMware Horizon Client (vmware-view)  - [my.vmware.com](https://my.vmware.com/web/vmware/details?downloadGroup=CART17Q1_LIN32_440&productId=578&rPId=15158)
 
 После этого можно устанавливать Connector. 
-Пакет для установки можно скачать [ЗДЕСЬ](http://get.myconnector.ru). Либо собственноручно собрать пакет по [инструкции](http://git.myconnector.ru/blob/master/deb/README.md).
+Пакет для установки можно скачать [ЗДЕСЬ](http://get.myconnector.ru). Также можно собственноручно собрать пакет по [инструкции](http://git.myconnector.ru/blob/master/deb/README.md) или установить напрямую из исходников с помощью утилиты [make](http://wiki.myconnector.ru/install#3-make)
+
+### 3. make
+После установки всех зависимостей:
+
+`git clone https://github.com/ekorneechev/Connector`
+
+`cd Connector/`
+
+`sudo make install`
