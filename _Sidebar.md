@@ -6,6 +6,6 @@
 * [Дополнительные параметры подключений](http://wiki.myconnector.ru/other_parameters)
 * [Список сохраненных подключений](http://wiki.myconnector.ru/list_connect)
 * [Режим КИОСК](http://wiki.myconnector.ru/kiosk)
-* [Другие возможности](http://wiki.myconnector.ru/other)
 * [Сетевые файловые ресурсы](http://wiki.myconnector.ru/fileservers)
+* [Другие возможности](http://wiki.myconnector.ru/other)
 * [Сайт проекта Connector](http://www.myconnector.ru)
