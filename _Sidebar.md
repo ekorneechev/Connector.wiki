@@ -1,3 +1,4 @@
+Содержание Wiki:
 * [Главная](http://wiki.myconnector.ru)
 * [Установка](http://wiki.myconnector.ru/install)
 * [Первый запуск](http://wiki.myconnector.ru/first_start)
@@ -6,4 +7,5 @@
 * [Список сохраненных подключений](http://wiki.myconnector.ru/list_connect)
 * [Режим КИОСК](http://wiki.myconnector.ru/kiosk)
 * [Другие возможности](http://wiki.myconnector.ru/other)
+* [Сетевые файловые ресурсы](http://wiki.myconnector.ru/fileservers)
 * [Сайт проекта Connector](http://www.myconnector.ru)
