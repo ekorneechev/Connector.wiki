@@ -1,4 +1,4 @@
-Содержание Wiki:
+### Содержание Wiki:
 * [Главная](http://wiki.myconnector.ru)
 * [Установка](http://wiki.myconnector.ru/install)
 * [Первый запуск](http://wiki.myconnector.ru/first_start)
