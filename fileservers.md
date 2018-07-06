@@ -3,7 +3,7 @@
 
 Программа для открытия ресурсов указывается в [параметрах программы](http://wiki.myconnector.ru/configure). По умолчанию, устанавливается команда `xdg-open`.
 
-Для подключения к сетевым файловым ресурсам в строке адреса (как на [главном окне](https://github.com/ekorneechev/Connector/raw/gh-pages/images/screenshot.png), так и в [дополнительных параметрах](https://github.com/ekorneechev/Connector/wiki/other_parameters)) обязательно указание протокола подключения:
+Для подключения к сетевым файловым ресурсам в строке адреса (как на [главном окне](https://github.com/ekorneechev/Connector/raw/gh-pages/images/screenshot.png), так и в [дополнительных параметрах](https://github.com/ekorneechev/Connector/wiki/other_parameters)) **обязательно** указание протокола подключения:
 * `ftp://` - для подключения к [FTP](https://ru.wikipedia.org/wiki/FTP)-серверу;
 * `smb://` - ресурсы Windows, доступные по протоколу [SMB](https://ru.wikipedia.org/wiki/SMB);
 * `dav://` или `davs://` - подключение через [WebDAV](https://ru.wikipedia.org/wiki/WebDAV) (расширение протокола HTTP или HTTPS);
