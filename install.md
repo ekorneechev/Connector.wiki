@@ -3,9 +3,8 @@
 ### 1. ALT (АльтЛинукс)
 Актуальная версия пакета всегда доступна в официальном стабильном репозитории p8:
 
-`$ su -`
-
-`# apt-get update; apt-get install connector`
+    $ su -
+    # apt-get update; apt-get install connector
 
 ### 2. Linux Mint & Ubuntu
 Для оптимальной работы приложения необходимо установить следующие пакеты:
@@ -18,9 +17,8 @@
 
 Все данные программы можно установить либо в _Менеджере пакетов Synaptic_, либо через командную строку:
 
-`sudo apt-get update`
-
-`sudo apt-get install libgtk-3-0 python3 python3-gi remmina vncviewer`
+    sudo apt-get update
+    sudo apt-get install libgtk-3-0 python3 python3-gi remmina vncviewer
 
 #### FreeRDP 
 Рекомендуется установить свежую версию из исходников (на сентябрь 2017 года в репозиториях Ubuntu версия FreeRDP 1.1.0, которая не рекомендуется для использования в Connector). Установка подробно описана [здесь](https://github.com/FreeRDP/FreeRDP/wiki/Compilation).
@@ -35,10 +33,9 @@
 Готовый бинарный пакет для установки можно скачать [ЗДЕСЬ](http://get.myconnector.ru). Также можно собственноручно собрать пакет по [инструкции](http://git.myconnector.ru/blob/master/deb/README.md) или установить напрямую из исходников с помощью утилиты [make](http://wiki.myconnector.ru/install#3-make).
 
 ### 3. make
-После установки всех зависимостей (для mint/ubuntu - см. выше, для alt - указаны в [spec-файле](http://git.myconnector.ru/blob/master/rpm/connector.spec#L14) в секциях requires)
+После установки всех зависимостей (для mint/ubuntu - см. выше, для alt - указаны в [spec-файле](http://git.myconnector.ru/blob/master/rpm/connector.spec#L14) в секциях requires):
 
-`git clone https://github.com/ekorneechev/Connector`
-
-`cd Connector/`
-
-`sudo make install`
+    git clone https://github.com/ekorneechev/Connector
+    cd Connector
+    git checkout <release> # по умолчанию 'master', список релизов: `git tag -l`
+    sudo make install
