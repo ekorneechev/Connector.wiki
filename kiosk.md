@@ -8,13 +8,10 @@
 
 Как видно на данном изображении, по умолчанию доступ к настройке отключен. Для его включения необходимо любым способом отредактировать конфигурационный файл `/etc/connector/kiosk.access` (с правами администратора). Ниже представлено содержимое по умолчанию данного файла:
 
-`# Enable/disable mode 'KIOSK'`
-
-`# Change the key to 1, yes or on to activate the mode.`
-
-`# Leave the key blank or enter 0/no/off to turn off the mode.`
-
-`ACCESS = OFF`
+    # Enable/disable mode 'KIOSK'`
+    # Change the key to 1, yes or on to activate the mode.`
+    # Leave the key blank or enter 0/no/off to turn off the mode.`
+    `ACCESS = OFF`
 
 Необходимо указать одно из следующих значений: 1, YES или ON (регистр значения не имеет). После сохранения конфигурационного файла и перезапуска Connector'а - доступ к настройке уже есть:
 
