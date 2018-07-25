@@ -7,5 +7,7 @@
 * [Список сохраненных подключений](http://wiki.myconnector.ru/list_connect)
 * [Режим КИОСК](http://wiki.myconnector.ru/kiosk)
 * [Сетевые файловые ресурсы](http://wiki.myconnector.ru/fileservers)
+* [Значок в области уведомлений](http://wiki.myconnector.ru/tray)
+* [Использование в командной строке](http://wiki.myconnector.ru/command_line)
 * [Другие возможности](http://wiki.myconnector.ru/other)
 * [Сайт проекта Connector](http://www.myconnector.ru)
