@@ -1,1 +1,1 @@
-<в разработке>
+![Иконка в области уведомлений и  меню доступное из него](https://raw.githubusercontent.com/ekorneechev/Connector/gh-pages/images/tray.png)
