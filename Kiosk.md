@@ -2,7 +2,7 @@
 С версии 1.5.0 в программе Connector появилась возможность ее запуска в режиме киоска.
 Данная функция находится в режиме **тестирования**.
 
-Режим киоска включается в [параметрах программы](http://wiki.myconnector.ru/configure) на вкладке "Для администраторов":
+Режим киоска включается в [параметрах программы](http://wiki.myconnector.ru/Program-settings) на вкладке "Для администраторов":
 
 ![Доступ к настройке режима отключен](https://raw.githubusercontent.com/ekorneechev/Connector/gh-pages/images/kiosk_disabled.png)
 
