@@ -5,4 +5,4 @@
 
 ![Дополнительные параметры RDP-подключения](https://raw.githubusercontent.com/ekorneechev/Connector/gh-pages/images/pref_rdp.png)
 
-Как видно из изображения, Вы также можете сохранить введенные значения в [список подключений](https://github.com/ekorneechev/Connector/wiki/list_connect). Для этого Вам необходимо ввести имя подключения и нажать кнопку "Сохранить".
+Как видно из изображения, Вы также можете сохранить введенные значения в [список подключений](https://github.com/ekorneechev/Connector/wiki/List-of-saved-connections). Для этого Вам необходимо ввести имя подключения и нажать кнопку "Сохранить".
