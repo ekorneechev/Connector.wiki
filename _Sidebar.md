@@ -10,4 +10,4 @@
 * [Значок в области уведомлений](http://wiki.myconnector.ru/Tray-indicator)
 * [Использование в командной строке](http://wiki.myconnector.ru/Command-line-uses)
 * [Другие возможности](http://wiki.myconnector.ru/Other-features)
-* [Сайт проекта Connector](http://www.myconnector.ru)
+* [Сайт проекта Connector](http://myconnector.ru)
