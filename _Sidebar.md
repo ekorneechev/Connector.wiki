@@ -1,7 +1,7 @@
 ### Содержание Wiki:
 * [Главная](http://wiki.myconnector.ru)
-* [Установка](http://wiki.myconnector.ru/install)
-* [Первый запуск](http://wiki.myconnector.ru/first_start)
+* [Установка](http://wiki.myconnector.ru/Install)
+* [Первый запуск](http://wiki.myconnector.ru/First-start)
 * [Настройка программы](http://wiki.myconnector.ru/configure)
 * [Дополнительные параметры подключений](http://wiki.myconnector.ru/other_parameters)
 * [Список сохраненных подключений](http://wiki.myconnector.ru/list_connect)
