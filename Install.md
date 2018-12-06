@@ -12,8 +12,9 @@
 * python3 (>=3.2)
 * python3-gi (>=3.2)
 * remmina (>=1.0)
-* freerdp-x11 (>=1.2.0)
+* freerdp-x11 (>=1.2.0) (для Ubuntu14/Mint17), freerdp2-x11 (Ubuntu18/Mint19)
 * vncviewer
+* python3-keyring
 
 Все данные программы можно установить либо в _Менеджере пакетов Synaptic_, либо через командную строку:
 
