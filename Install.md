@@ -19,7 +19,7 @@
 Все данные программы можно установить либо в _Менеджере пакетов Synaptic_, либо через командную строку:
 
     sudo apt-get update
-    sudo apt-get install libgtk-3-0 python3 python3-gi remmina vncviewer
+    sudo apt-get install libgtk-3-0 python3 python3-gi remmina vncviewer python3-keyring
 
 #### FreeRDP 
 Рекомендуется установить свежую версию из исходников (на сентябрь 2017 года в репозиториях Ubuntu версия FreeRDP 1.1.0, которая не рекомендуется для использования в Connector). Установка подробно описана [здесь](https://github.com/FreeRDP/FreeRDP/wiki/Compilation).
