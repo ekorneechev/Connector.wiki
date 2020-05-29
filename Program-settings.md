@@ -9,4 +9,4 @@
 
 На вкладке "Расширенные" есть возможность очистить базу адресов серверов, к которым было совершено подключение (выпадающий список при вводе адреса на главном окне или в доп. параметрах), и [список сохраненных подключений](http://wiki.myconnector.ru/List-of-saved-connections). Также здесь имеется флажок включения/выключения [значка в области уведомлений](http://wiki.myconnector.ru/Tray-indicator) и [режима "Киоск"](http://wiki.myconnector.ru/Kiosk).
 
-![Параметры программы Connector, вкладка "Расширенные"](https://raw.githubusercontent.com/ekorneechev/Connector/gh-pages/images/kiosk_disabled.png)
+![Параметры программы Connector, вкладка "Расширенные"](https://raw.githubusercontent.com/ekorneechev/Connector/gh-pages/images/parametres_additional.png)
