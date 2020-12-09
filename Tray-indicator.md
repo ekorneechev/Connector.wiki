@@ -3,4 +3,4 @@
 
 ![Иконка в области уведомлений и  меню доступное из него](https://raw.githubusercontent.com/ekorneechev/Connector/gh-pages/images/tray.png)
 
-По умолчанию, данный функционал включен, отключить его можно в [настройках программы](http://wiki.myconnector.ru/Program-settings) на вкладке "Расширенные".
+По умолчанию, данный функционал включен, отключить его можно в [настройках программы](http://oldwiki.myconnector.ru/Program-settings) на вкладке "Расширенные".
