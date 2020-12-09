@@ -87,4 +87,4 @@ DESCRIPTION
 
 ```
 
-[Старая инструкция (для версии ниже 1.9.0)](http://wiki.myconnector.ru/Kiosk-before-1.9.0)
+[Старая инструкция (для версии ниже 1.9.0)](http://oldwiki.myconnector.ru/Kiosk-before-1.9.0)
