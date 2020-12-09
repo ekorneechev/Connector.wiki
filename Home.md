@@ -1,6 +1,6 @@
 ## Добро пожаловать на wiki-страничку Connector!
 
-**Connector** - инструмент системного администратора для осуществления удаленного доступа к компьютерам с различными операционными системами с использованием распространенных типов подключения - таких как RDP, VNC, NX, XDMCP, SSH, SFTP, SPICE и технологий Citrix и VMware. C помощью Connector также есть возможность подключения к web-ресурсам и [файловым серверам](http://wiki.myconnector.ru/Access-to-fileservers).
+**Connector** - инструмент системного администратора для осуществления удаленного доступа к компьютерам с различными операционными системами с использованием распространенных типов подключения - таких как RDP, VNC, NX, XDMCP, SSH, SFTP, SPICE и технологий Citrix и VMware. C помощью Connector также есть возможность подключения к web-ресурсам и [файловым серверам](http://oldwiki.myconnector.ru/Access-to-fileservers).
 
 Преимущества данной программы:
 
@@ -18,14 +18,14 @@ Connector является программой, реализующей инте
 Разработка и тестирование программы на данный момент идет для ОС AltLinux (пакет присутствует в последней стабильной ветке обновлений p8). Также выпускаются релизы для ОС Linux Mint и Ubuntu.
 
 ### Содержание wiki:
-* [Главная](http://wiki.myconnector.ru)
-* [Установка](http://wiki.myconnector.ru/Install)
-* [Первый запуск](http://wiki.myconnector.ru/First-start)
-* [Настройка программы](http://wiki.myconnector.ru/Program-settings)
-* [Дополнительные параметры подключений](http://wiki.myconnector.ru/Additional-connection-settings)
-* [Список сохраненных подключений](http://wiki.myconnector.ru/List-of-saved-connections)
-* [Режим КИОСК](http://wiki.myconnector.ru/Kiosk)
-* [Сетевые файловые ресурсы](http://wiki.myconnector.ru/Access-to-fileservers)
-* [Значок в области уведомлений](http://wiki.myconnector.ru/Tray-indicator)
-* [Использование в командной строке](http://wiki.myconnector.ru/Command-line-uses)
-* [Другие возможности](http://wiki.myconnector.ru/Other-features)
+* [Главная](http://oldwiki.myconnector.ru)
+* [Установка](http://oldwiki.myconnector.ru/Install)
+* [Первый запуск](http://oldwiki.myconnector.ru/First-start)
+* [Настройка программы](http://oldwiki.myconnector.ru/Program-settings)
+* [Дополнительные параметры подключений](http://oldwiki.myconnector.ru/Additional-connection-settings)
+* [Список сохраненных подключений](http://oldwiki.myconnector.ru/List-of-saved-connections)
+* [Режим КИОСК](http://oldwiki.myconnector.ru/Kiosk)
+* [Сетевые файловые ресурсы](http://oldwiki.myconnector.ru/Access-to-fileservers)
+* [Значок в области уведомлений](http://oldwiki.myconnector.ru/Tray-indicator)
+* [Использование в командной строке](http://oldwiki.myconnector.ru/Command-line-uses)
+* [Другие возможности](http://oldwiki.myconnector.ru/Other-features)
